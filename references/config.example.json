@@ -1,0 +1,9 @@
+{
+  "smtp": {
+    "server": "smtp.gmail.com",
+    "port": 587,
+    "user": "tu_correo@gmail.com",
+    "password": "tu_contraseña_o_app_password"
+  },
+  "sender_email": "tu_correo@gmail.com"
+}
